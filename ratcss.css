@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    overflow: hidden;
+}
+
+#sewer {
+    position: relative;
+    width: 1440px;
+    height: 1024px;
+    overflow: hidden;
+}
+
+.rat {
+    position: absolute;
+    width: 50px;
+    animation: scurry 12s linear infinite;
+}
+
+.rat svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.leg {
+    transform-box: fill-box;
+    transform-origin: center top;
+    animation: walk 0.12s ease-in-out infinite alternate;
+}
+
+.leg2,
+.leg4 {
+    animation-direction: alternate-reverse;
+}
+
+/* Keyframes for Leg Movement */
+@keyframes walk {
+    from {
+        transform: rotate(-30deg);
+    }
+    to {
+        transform: rotate(30deg);
+    }
+}   
+
+/* Keyframes for Rat Scurry */
+@keyframes scurry {
+    from {
+        transform: translateX(1440px);
+    }
+    to {
+        transform: translateX(-160px);
+    }
+}
